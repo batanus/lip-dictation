@@ -1,5 +1,7 @@
 # lip-dictation
 
+[![Spark](https://spark.entire.vc/badges/batanus-lip-dictation/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/tools/batanus-lip-dictation?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 **Talk to Claude Code without making a sound.** Press a button above the prompt, mouth a phrase at your webcam, press again, and the words appear in the prompt box. A lip-reading model ([Auto-AVSR](https://github.com/mpc001/auto_avsr)) runs locally on your Mac: no audio is recorded and no video leaves your machine.
 
 ![Animation: press Lip dictation, mouth a phrase, press Stop, and the text appears in the prompt](docs/demo.gif)
